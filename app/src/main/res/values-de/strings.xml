@@ -184,7 +184,7 @@
     <string name="about_contributing_organizations_title">Mitwirkende Organisationen</string>
     <string name="storage_user_selected_location_title">Benutzerdefinierter Speicherort</string>
     <string name="notification_success_channel_title">Erfolgsbenachrichtigung</string>
-    <string name="storage_webdav_option_title">WebDAV-Cloud (Beta)</string>
+    <string name="storage_webdav_option_title">WebDAV-Cloud (empfohlen)</string>
     <string name="storage_webdav_option_summary">Integrierter direkter WebDAV-Zugang</string>
     <string name="storage_webdav_config_url">WebDAV-URL</string>
     <string name="notification_apk_not_backed_up">Liste der Apps wird gespeichert, die wir nicht sichern können.</string>
@@ -269,4 +269,6 @@
     <string name="backup_app_check_success_intro">%1$d Datensicherungen wurden gefunden und %2$d%% ihrer Daten (%3$s) erfolgreich überprüft:</string>
     <string name="backup_app_check_error_only_broken_snapshots">Wir haben %1$d Datensicherungen gefunden. Sie waren jedoch alle beschädigt. Bitte führe eine Sicherung erfolgreich durch und versuche dann erneut, die Überprüfung durchzuführen.</string>
     <string name="backup_app_check_error_has_snapshots">Wir haben %1$d Datensicherungen gefunden, einige von ihnen sind beschädigt oder haben Fehler. Im Folgenden sind die Sicherungen aufgeführt, die wiederhergestellt werden können.</string>
+    <string name="settings_backup_nothing_selected_title">Nichts zu sichern</string>
+    <string name="settings_backup_nothing_selected_text">Sie haben noch keine Daten für die Sicherung ausgewählt.\n\nAktivieren Sie zunächst „Meine Apps sichern“ oder „Meine Dateien sichern“.</string>
 </resources>

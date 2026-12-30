@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="about_version">Phiên bản: %s</string>
-    <string name="about_summary">Một ứng dụng sao lưu sử dụng API sao lưu của Android.</string>
+    <string name="about_summary">Một ứng dụng sao lưu sử dụng API sao lưu cục bộ của Android. Miễn phí, được phát hành dưới giấy phép Apache 2.\n\nNhư tất thảy phần mềm khác, Seedvault có thể chứa lỗi hoặc lỗ hổng.</string>
     <string name="about_title">Giới thiệu</string>
     <string name="storage_internal_warning_use_anyway">Vẫn sử dụng</string>
     <string name="storage_internal_warning_choose_other">Chọn mục khác</string>
@@ -60,7 +60,7 @@
     <string name="notification_success_title">Sao lưu hoàn tất</string>
     <string name="notification_title">Bản sao lưu đang chạy</string>
     <string name="notification_channel_title">Thông báo sao lưu</string>
-    <string name="recovery_code_recreated">Mã phục hồi mới đã được tạo thành công</string>
+    <string name="recovery_code_recreated">Mã phục hồi mới đã được tạo thành công. Đang thoát…</string>
     <string name="recovery_code_verification_new_dialog_message">Việc tạo mã mới sẽ làm các bản sao lưu hiện có của bạn không thể truy cập được. Chúng tôi sẽ cố gắng xóa chúng nếu có thể.
 \n
 \nBạn có chắc bạn muốn làm việc này không\?</string>
@@ -115,8 +115,8 @@
     <string name="settings_backup_apk_dialog_cancel">Hủy</string>
     <string name="settings_backup_apk_dialog_message">Bản sao lưu ứng dụng bị tắt vẫn sẽ sao lưu dữ liệu ứng dụng. Tuy nhiên, nó sẽ không được tự động khôi phục. \n \nBạn sẽ cần phải cài đặt thủ công tất cả ứng dụng trong khi \"Khôi phục tự động\" được bật.</string>
     <string name="settings_backup_apk_dialog_title">Thực sự tắt sao lưu ứng dụng?</string>
-    <string name="settings_backup_apk_summary">Sao lưu bản thân các ứng dụng. Nếu không, chỉ có dữ liệu ứng dụng được sao lưu.</string>
-    <string name="settings_backup_apk_title">Sao lưu ứng dụng</string>
+    <string name="settings_backup_apk_summary">Chỉ sao lưu bản thân các ứng dụng. Nếu không, sẽ chỉ có dữ liệu ứng dụng được sao lưu.</string>
+    <string name="settings_backup_apk_title">Sao lưu APK</string>
     <string name="settings_auto_restore_summary_usb">Lưu ý: %1$s của bạn cần phải được cắm điện để thực hiện việc này.</string>
     <string name="settings_auto_restore_summary">Khi cài đặt lại ứng dụng, khôi phục cài đặt và dữ liệu đã sao lưu.</string>
     <string name="settings_auto_restore_title">Khôi phục tự động</string>

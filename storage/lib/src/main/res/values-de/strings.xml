@@ -39,4 +39,5 @@
     <string name="check_files_text">\"%s\" enthält die folgenden Dateien:</string>
     <string name="check_files_error">Sicherung defekt. Dateien möglicherweise nicht vollständig wiederherstellbar.</string>
     <string name="content_remove">Entfernen</string>
+    <string name="nav_back">Zurück navigieren</string>
 </resources>
